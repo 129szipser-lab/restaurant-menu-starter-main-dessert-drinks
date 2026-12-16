@@ -1,0 +1,108 @@
+body {
+    /* margin: 0; */
+    background-color: rgba(33, 184, 230, 0.644);
+    font-family: "Oswald", sans-serif;
+    color: rgb(94, 56, 7);
+}
+
+#header {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+#footer {
+    Text-align: center;
+    padding: 40px 20px;
+    color: rgb(124, 83, 21)
+}
+
+.category {
+    padding: 50px 20px;
+}
+
+#drinks {}
+
+#drinks h2,
+#drinks .price {
+    color: #ce9504;
+}
+
+#appetizers {}
+
+#appetizers h2,
+#appetizers .price {
+    color: #ce9504;
+}
+
+#specials {
+    text-align: center;
+}
+
+#specials h2,
+#specials .price {
+    color: #ce9504;
+}
+
+#entree {
+    text-align: left;
+}
+
+#entree h2,
+#entree .price {
+    color: #ce9504;
+}
+
+.category h2,
+.category ul {
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.category h2 {
+    margin-top: 0;
+    margin-bottom: 30px;
+    font-size: 40px;
+}
+
+.category h2 img {
+    width: 80px;
+    vertical-align: middle;
+    margin-right: 20px;
+}
+
+.category ul {
+    list-style: none;
+    padding: 0;
+}
+
+.category li {
+    margin-bottom: 22px;
+}
+
+.item {
+    display: flex;
+    align-items: baseline;
+}
+
+h1 {
+    margin: 0;
+    font-size: 64px;
+    color: #f4f1ea;
+    letter-spacing: 2px;
+}
+
+.tagline {
+    margin: 10px 0 0 0;
+    font-size: 20px;
+    font-style: italic;
+    color: #cfae1a;
+}
+
+table,
+th,
+td {
+    border: 1px solid black;
+    border-collapse: collapse;
+    min-width: 100px;
+}
